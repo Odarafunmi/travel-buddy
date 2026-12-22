@@ -1,0 +1,22 @@
+Travel buddy · provisional map-data record
+
+This file records the known sources and outstanding licensing checks. It is not a blanket grant of rights to the generated map files.
+
+OpenStreetMap-derived data
+
+The rail, ferry, shoreline and 23 named-place inputs were taken from 0xEmmo/third-mainland, whose repository identifies its code as MIT-licensed and map data as OpenStreetMap data under the Open Database License (ODbL 1.0). If those data are distributed, retain the attribution:
+
+  © OpenStreetMap contributors
+  https://www.openstreetmap.org/copyright
+
+Nominatim place names used for search and labels are derived from OpenStreetMap and are subject to ODbL 1.0. Attribution is shown above.
+
+Other sources
+
+Lagos ward names and centroids are from temikeezy/nigeria-geojson-data (MIT licence). The source boundary file records GRID3 Nigeria operational LGA boundaries and CC BY 4.0. Its upstream licence and attribution still need to be confirmed against the original GRID3 terms.
+
+BLOCKED BEFORE RELEASE
+
+The 25 MB roads-dash.geojson file used to produce the map streets, tiles, search index and road-routing graph was downloaded from obehi1/lagos-road-risk. That repository has no identified licence file, and its road-data provenance is unconfirmed. The build script assumes neither an ODbL licence nor OpenStreetMap attribution for this file. Do not publish or distribute the road-derived outputs or use them for production navigation until the owner confirms the source and licence. Replace this input with a properly licensed road extract if that cannot be confirmed.
+
+The checked-in generated map is therefore a development preview only while that clearance is pending. See docs/DATA_SOURCES.md for the detailed source register and release checklist.

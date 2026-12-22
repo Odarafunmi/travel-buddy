@@ -1,0 +1,38 @@
+.hub { display: flex; flex-direction: column; gap: 12px; color: #273129; }
+.heading { display: flex; align-items: center; gap: 10px; }
+.icon { flex: 0 0 36px; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 11px; background: #eaf3ec; color: #176b3b; }
+.eyebrow { color: #61816a; font-size: 8px; font-weight: 760; letter-spacing: 1.1px; }
+.heading h2 { margin: 4px 0 0; color: #243027; font-size: 20px; line-height: 1.2; letter-spacing: -.55px; }
+.intro { margin: -2px 0 0; color: #6d7970; font-size: 11px; line-height: 1.55; }
+.privacy { padding: 10px 11px; display: flex; align-items: flex-start; gap: 8px; border: 1px solid #dce9de; border-radius: 11px; background: #f4f8f4; color: #55685a; font-size: 10px; line-height: 1.5; }
+.privacy svg { flex: 0 0 16px; margin-top: 1px; color: #267146; }
+.privacy b { color: #31573a; }
+.form { display: flex; flex-direction: column; gap: 10px; }
+.formHeading { display: flex; justify-content: space-between; align-items: baseline; color: #334239; font-size: 11px; font-weight: 700; }
+.formHeading span { color: #8a948d; font-size: 9px; font-weight: 500; }
+.segment { min-width: 0; padding: 11px; display: flex; flex-direction: column; gap: 9px; border: 1px solid #e1e9e2; border-radius: 13px; background: #fff; }
+.segment legend { padding: 0 5px; color: #536259; font-size: 9px; font-weight: 680; }
+.segment legend span { color: #197343; font-variant-numeric: tabular-nums; }
+.placePair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.placePair label,.fullLabel { min-width: 0; display: flex; flex-direction: column; gap: 5px; color: #59665d; font-size: 9px; font-weight: 650; }
+.placePair label > span,.fullLabel > span { color: #89928b; font-size: 8px; font-weight: 450; }
+.placePair input,.placePair select,.fullLabel textarea { width: 100%; min-width: 0; padding: 8px 9px; border: 1px solid #e2e8e2; border-radius: 8px; outline: none; background: #fafcfa; color: #29332c; font-family: inherit; font-size: 10px; font-weight: 450; }
+.placePair input,.placePair select { min-height: 36px; }
+.fullLabel textarea { min-height: 57px; resize: vertical; line-height: 1.45; }
+.placePair input:focus,.placePair select:focus,.fullLabel textarea:focus { border-color: #8bb798; box-shadow: 0 0 0 3px rgba(24,128,68,.08); }
+.add { min-height: 37px; display: flex; justify-content: center; align-items: center; gap: 6px; border: 1px dashed #bed3c2; border-radius: 9px; background: #f8fbf8; color: #24613a; font-size: 10px; font-weight: 650; cursor: pointer; }
+.add:hover { background: #eef6f0; }
+.remove { width: fit-content; padding: 3px 0; display: inline-flex; align-items: center; gap: 5px; border: 0; background: transparent; color: #8b5a4f; font-size: 9px; cursor: pointer; }
+.consent { padding: 10px; display: flex; align-items: flex-start; gap: 8px; border: 1px solid #e2e8e2; border-radius: 10px; background: #fafcfa; color: #57645b; font-size: 9px; line-height: 1.5; cursor: pointer; }
+.consent input { flex: 0 0 auto; margin: 1px 0 0; accent-color: #176b3b; }
+.error,.success { margin: 0; padding: 9px 10px; display: flex; align-items: flex-start; gap: 6px; border-radius: 9px; font-size: 10px; line-height: 1.45; }
+.error { border: 1px solid #f0d6d2; background: #fff5f3; color: #914b40; }
+.success { border: 1px solid #d3e7d7; background: #f2f8f3; color: #356041; }
+.success svg { flex: 0 0 16px; }
+.submit { min-height: 42px; padding: 0 13px; display: flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 10px; background: #135c35; color: #fff; font-family: inherit; font-size: 11px; font-weight: 700; cursor: pointer; transition: background .15s ease, transform .15s ease; }
+.submit:hover:not(:disabled) { transform: translateY(-1px); background: #0e4b2b; }
+.submit:disabled { opacity: .54; cursor: not-allowed; }
+.sessionNote { margin: 0; color: #69806e; font-size: 9px; line-height: 1.45; }
+.disclaimer { margin: 0; color: #8a938c; font-size: 9px; line-height: 1.5; }
+@media (max-width: 380px) { .placePair { grid-template-columns: 1fr; } .heading h2 { font-size: 18px; } }
+@media (prefers-reduced-motion: reduce) { .submit { transition: none; } }
